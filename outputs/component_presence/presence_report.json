@@ -1,0 +1,435 @@
+[
+    {
+        "Component": "side_cover",
+        "StencilValue": 1,
+        "MaskPixels": 4533,
+        "EdgeRatio": 0.0777,
+        "Contrast": 60.95,
+        "BoundingBox": [
+            1238,
+            154,
+            3078,
+            2169
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "box",
+        "StencilValue": 2,
+        "MaskPixels": 2797388,
+        "EdgeRatio": 0.0098,
+        "Contrast": 26.03,
+        "BoundingBox": [
+            1238,
+            155,
+            3078,
+            2169
+        ],
+        "Status": "STRUCTURAL_COMPONENT"
+    },
+    {
+        "Component": "slanted_plate",
+        "StencilValue": 3,
+        "MaskPixels": 381,
+        "EdgeRatio": 0.0157,
+        "Contrast": 18.05,
+        "BoundingBox": [
+            1388,
+            938,
+            2813,
+            2102
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "small_washer_2",
+        "StencilValue": 4,
+        "MaskPixels": 731,
+        "EdgeRatio": 0.0137,
+        "Contrast": 23.03,
+        "BoundingBox": [
+            1389,
+            853,
+            2939,
+            2103
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "small_washer_1",
+        "StencilValue": 5,
+        "MaskPixels": 564,
+        "EdgeRatio": 0.0461,
+        "Contrast": 42.28,
+        "BoundingBox": [
+            1521,
+            605,
+            2813,
+            2102
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "large_washer_5",
+        "StencilValue": 6,
+        "MaskPixels": 14856,
+        "EdgeRatio": 0.0195,
+        "Contrast": 14.92,
+        "BoundingBox": [
+            1389,
+            853,
+            2939,
+            2101
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "large_washer_4",
+        "StencilValue": 7,
+        "MaskPixels": 25561,
+        "EdgeRatio": 0.008,
+        "Contrast": 17.8,
+        "BoundingBox": [
+            1229,
+            918,
+            2868,
+            2082
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "large_washer_3",
+        "StencilValue": 8,
+        "MaskPixels": 14182,
+        "EdgeRatio": 0.0114,
+        "Contrast": 25.07,
+        "BoundingBox": [
+            1247,
+            854,
+            2939,
+            2138
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "large_washer_2",
+        "StencilValue": 9,
+        "MaskPixels": 18169,
+        "EdgeRatio": 0.0267,
+        "Contrast": 22.71,
+        "BoundingBox": [
+            1560,
+            605,
+            2629,
+            2098
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "large_washer_1",
+        "StencilValue": 10,
+        "MaskPixels": 25663,
+        "EdgeRatio": 0.0,
+        "Contrast": 1.29,
+        "BoundingBox": [
+            2651,
+            854,
+            2939,
+            1121
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "M10_nuts_5",
+        "StencilValue": 11,
+        "MaskPixels": 299,
+        "EdgeRatio": 0.0134,
+        "Contrast": 19.24,
+        "BoundingBox": [
+            1434,
+            982,
+            2840,
+            2102
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "M10_nuts_4",
+        "StencilValue": 12,
+        "MaskPixels": 226,
+        "EdgeRatio": 0.0177,
+        "Contrast": 29.13,
+        "BoundingBox": [
+            2074,
+            605,
+            2783,
+            2081
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "M10_nuts_3",
+        "StencilValue": 13,
+        "MaskPixels": 211,
+        "EdgeRatio": 0.0095,
+        "Contrast": 47.62,
+        "BoundingBox": [
+            1229,
+            907,
+            2921,
+            2023
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "M10_nuts_2",
+        "StencilValue": 14,
+        "MaskPixels": 74,
+        "EdgeRatio": 0.0541,
+        "Contrast": 60.42,
+        "BoundingBox": [
+            1246,
+            918,
+            1710,
+            2138
+        ],
+        "Status": "NEEDS_REVIEW"
+    },
+    {
+        "Component": "M10_nuts_1",
+        "StencilValue": 15,
+        "MaskPixels": 121,
+        "EdgeRatio": 0.0,
+        "Contrast": 19.97,
+        "BoundingBox": [
+            2611,
+            1913,
+            2791,
+            2064
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "M8_nuts_3",
+        "StencilValue": 16,
+        "MaskPixels": 7397,
+        "EdgeRatio": 0.0403,
+        "Contrast": 34.58,
+        "BoundingBox": [
+            1435,
+            606,
+            2628,
+            2100
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "M8_nuts_6",
+        "StencilValue": 17,
+        "MaskPixels": 285,
+        "EdgeRatio": 0.0035,
+        "Contrast": 24.35,
+        "BoundingBox": [
+            2470,
+            635,
+            2921,
+            2081
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "M8_nuts_5",
+        "StencilValue": 18,
+        "MaskPixels": 124,
+        "EdgeRatio": 0.0081,
+        "Contrast": 16.09,
+        "BoundingBox": [
+            2141,
+            1088,
+            2872,
+            2056
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "M8_nuts_4",
+        "StencilValue": 19,
+        "MaskPixels": 88,
+        "EdgeRatio": 0.0114,
+        "Contrast": 24.53,
+        "BoundingBox": [
+            2075,
+            1488,
+            2256,
+            1652
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "M8_nuts_1",
+        "StencilValue": 20,
+        "MaskPixels": 411,
+        "EdgeRatio": 0.0462,
+        "Contrast": 34.6,
+        "BoundingBox": [
+            1230,
+            634,
+            2920,
+            2137
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "M8_nuts_2",
+        "StencilValue": 21,
+        "MaskPixels": 109,
+        "EdgeRatio": 0.0367,
+        "Contrast": 49.2,
+        "BoundingBox": [
+            1246,
+            919,
+            1715,
+            2098
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+        "StencilValue": 22,
+        "MaskPixels": 22557,
+        "EdgeRatio": 0.0626,
+        "Contrast": 32.36,
+        "BoundingBox": [
+            2612,
+            1913,
+            2791,
+            2081
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+        "StencilValue": 23,
+        "MaskPixels": 26284,
+        "EdgeRatio": 0.0664,
+        "Contrast": 31.88,
+        "BoundingBox": [
+            2075,
+            1489,
+            2256,
+            1677
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+        "StencilValue": 24,
+        "MaskPixels": 33752,
+        "EdgeRatio": 0.0004,
+        "Contrast": 2.33,
+        "BoundingBox": [
+            2470,
+            636,
+            2920,
+            1111
+        ],
+        "Status": "POTENTIALLY_ABSENT"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+        "StencilValue": 25,
+        "MaskPixels": 31459,
+        "EdgeRatio": 0.0479,
+        "Contrast": 27.41,
+        "BoundingBox": [
+            1435,
+            983,
+            1620,
+            1198
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+        "StencilValue": 26,
+        "MaskPixels": 20715,
+        "EdgeRatio": 0.0583,
+        "Contrast": 26.17,
+        "BoundingBox": [
+            1561,
+            1973,
+            1715,
+            2137
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+        "StencilValue": 27,
+        "MaskPixels": 3025,
+        "EdgeRatio": 0.0939,
+        "Contrast": 20.27,
+        "BoundingBox": [
+            1230,
+            919,
+            1266,
+            1050
+        ],
+        "Status": "LIKELY_PRESENT"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+        "StencilValue": 28,
+        "MaskPixels": 22,
+        "EdgeRatio": 0.0455,
+        "Contrast": 24.39,
+        "BoundingBox": [
+            2555,
+            634,
+            2570,
+            699
+        ],
+        "Status": "NEEDS_REVIEW"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+        "StencilValue": 29,
+        "MaskPixels": 0,
+        "EdgeRatio": 0,
+        "Contrast": 0,
+        "BoundingBox": null,
+        "Status": "NOT_REPRESENTED_IN_MASK"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+        "StencilValue": 30,
+        "MaskPixels": 0,
+        "EdgeRatio": 0,
+        "Contrast": 0,
+        "BoundingBox": null,
+        "Status": "NOT_REPRESENTED_IN_MASK"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+        "StencilValue": 31,
+        "MaskPixels": 0,
+        "EdgeRatio": 0,
+        "Contrast": 0,
+        "BoundingBox": null,
+        "Status": "NOT_REPRESENTED_IN_MASK"
+    },
+    {
+        "Component": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+        "StencilValue": 32,
+        "MaskPixels": 5930,
+        "EdgeRatio": 0.0887,
+        "Contrast": 46.65,
+        "BoundingBox": [
+            2470,
+            635,
+            2570,
+            704
+        ],
+        "Status": "LIKELY_PRESENT"
+    }
+]

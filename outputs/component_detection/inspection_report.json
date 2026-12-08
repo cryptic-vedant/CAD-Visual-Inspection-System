@@ -1,0 +1,92 @@
+[
+    {
+        "Test Image": "BG_00_TestImage.png",
+        "Component": "Upper_Left_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage.png",
+        "Component": "Upper_Right_Fastener",
+        "Similarity Score": -0.338,
+        "Status": "CHANGED - REVIEW"
+    },
+    {
+        "Test Image": "BG_00_TestImage.png",
+        "Component": "Center_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage.png",
+        "Component": "Lower_Left_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage.png",
+        "Component": "Lower_Right_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage2.png",
+        "Component": "Upper_Left_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage2.png",
+        "Component": "Upper_Right_Fastener",
+        "Similarity Score": 0.176,
+        "Status": "CHANGED - REVIEW"
+    },
+    {
+        "Test Image": "BG_00_TestImage2.png",
+        "Component": "Center_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage2.png",
+        "Component": "Lower_Left_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage2.png",
+        "Component": "Lower_Right_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage3.png",
+        "Component": "Upper_Left_Fastener",
+        "Similarity Score": 0.643,
+        "Status": "CHANGED - REVIEW"
+    },
+    {
+        "Test Image": "BG_00_TestImage3.png",
+        "Component": "Upper_Right_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage3.png",
+        "Component": "Center_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage3.png",
+        "Component": "Lower_Left_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    },
+    {
+        "Test Image": "BG_00_TestImage3.png",
+        "Component": "Lower_Right_Fastener",
+        "Similarity Score": 1.0,
+        "Status": "SIMILAR"
+    }
+]

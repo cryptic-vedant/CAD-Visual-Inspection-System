@@ -1,0 +1,32 @@
+{
+    "Upper_Left_Fastener": [
+        407,
+        275,
+        92,
+        79
+    ],
+    "Upper_Right_Fastener": [
+        790,
+        259,
+        91,
+        82
+    ],
+    "Center_Fastener": [
+        602,
+        427,
+        83,
+        74
+    ],
+    "Lower_Left_Fastener": [
+        438,
+        568,
+        88,
+        59
+    ],
+    "Lower_Right_Fastener": [
+        757,
+        548,
+        82,
+        66
+    ]
+}

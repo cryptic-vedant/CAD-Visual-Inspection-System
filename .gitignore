@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# Temporary outputs
+outputs/alignment/
+outputs/individual_components/
